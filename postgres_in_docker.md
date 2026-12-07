@@ -96,3 +96,9 @@ docker stop ivan-pg-19
 docker rm ivan-pg-19
 docker volume rm pg19_data
 ```
+
+### полезные команды при работе с docker
+
+#### вывод информации о сети bridge
+
+`docker network inspect bridge`

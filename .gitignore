@@ -1,0 +1,6 @@
+.obsidian/
+Excalidraw/*
+*/**/tags
+
+!Excalidraw/Drawing*
+
