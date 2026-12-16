@@ -8,3 +8,7 @@ FOREIGN KEY (fk_publisher_id) REFERENCES publisher(publisher_id);
 
 ALTER TABLE passport
 ADD COLUMN registration text NOT NULL;
+
+-- удаляет значение по умолчанию у столбца status в таблице customer.
+ALTER TABLE customer
+ALTER COLUMN status DROP DEFAULT

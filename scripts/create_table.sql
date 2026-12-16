@@ -34,3 +34,25 @@ CREATE TABLE pasport
 	serial_number int NOT NULL,
 	fk_passport_person int REFERENCES person(person_id)
 );
+
+CREATE TABLE book
+(
+    book_id int GENERATED ALWAYS AS IDENTITY NOT NULL,
+    title text NOT NULL,
+    isbn varchar(32) NOT NULL,
+    publisher_id int NOT NULL,
+    
+    CONSTRAINT PK_book_book_id PRIMARY KEY(book_id)
+);
+----------------
+SELECT *
+INTO best_authors
+FROM author
+WHERE rating > 4.5;
+
+SELECT * FROM best_authors;
+
+INSERT INTO best_authors
+SELECT *
+FROM author
+WHERE rating < 4.5;
