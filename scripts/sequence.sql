@@ -41,3 +41,10 @@ VALUES('title', 'isbn', 1)
 ALTER TABLE book
 ALTER COLUMN book_id SET DEFAULT nextval('book_book_id_seq');
 ----------
+SELECT MAX(product_id) FROM products
+
+CREATE SEQUENCE IF NOT EXISTS products_product_id_seq
+START WITH 78 OWNED BY products.product_id;
+
+ALTER TABLE products
+ALTER COLUMN product_id SET DEFAULT nextval('products_product_id_seq');
